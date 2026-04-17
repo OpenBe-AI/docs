@@ -1,0 +1,101 @@
+/* OpenBe Docs — Global Styles */
+
+/* Card grid layouts */
+.card-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 20px 0;
+}
+
+.card-grid-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+  margin: 20px 0;
+}
+
+.card-grid-4 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 16px 0;
+}
+
+/* Individual cards */
+.card {
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.card-blue {
+  background: #F0F7FF;
+}
+
+.card-green {
+  background: #F0FFF4;
+}
+
+.card-pink {
+  background: #FFF0F7;
+}
+
+.card-yellow {
+  background: #FFF9E6;
+}
+
+.card-red {
+  background: #FFF0F0;
+}
+
+.card-purple {
+  background: #F5F0FF;
+}
+
+/* Card inner elements */
+.card-icon {
+  font-size: 28px;
+}
+
+.card-title {
+  font-weight: 700;
+  margin-top: 8px;
+}
+
+.card-desc {
+  font-size: 12px;
+  opacity: 0.6;
+  margin-top: 4px;
+}
+
+/* Dark mode support */
+.dark .card-blue {
+  background: rgba(59, 130, 246, 0.1);
+}
+
+.dark .card-green {
+  background: rgba(34, 197, 94, 0.1);
+}
+
+.dark .card-pink {
+  background: rgba(236, 72, 153, 0.1);
+}
+
+.dark .card-yellow {
+  background: rgba(234, 179, 8, 0.1);
+}
+
+.dark .card-red {
+  background: rgba(239, 68, 68, 0.1);
+}
+
+.dark .card-purple {
+  background: rgba(139, 92, 246, 0.1);
+}
